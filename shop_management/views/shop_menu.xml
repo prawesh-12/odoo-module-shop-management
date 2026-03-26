@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <menuitem id="menu_shop_root" name="Shop Management" sequence="10" />
+    <menuitem
+        id="menu_shop_list"
+        name="Shops"
+        parent="menu_shop_root"
+        action="action_shop_management"
+    />
+</odoo>
